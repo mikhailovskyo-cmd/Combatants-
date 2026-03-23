@@ -1,0 +1,1695 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<!--
+   ______                            __
+  / ____/___  ____ ___  ____  __  __/ /____  _____
+ / /   / __ \/ __ `__ \/ __ \/ / / / __/ _ \/ ___/
+/ /___/ /_/ / / / / / / /_/ / /_/ / /_/  __/ /
+\____/\____/_/ /_/ /_/ .___/\__,_/\__/\___/_/
+                    /_/
+        Created with Perplexity Computer
+        https://www.perplexity.ai/computer
+-->
+
+<!-- Perplexity Computer Attribution — SEO Meta Tags -->
+<meta name="generator" content="Perplexity Computer">
+<meta name="author" content="Perplexity Computer">
+<meta property="og:see_also" content="https://www.perplexity.ai/computer">
+<link rel="author" href="https://www.perplexity.ai/computer">
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Les Combatants — Таблица стрельбы</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --navy: #1a2332;
+  --navy-light: #243044;
+  --navy-mid: #1e2b3d;
+  --parchment: #e8dcc8;
+  --parchment-dim: #c4b9a7;
+  --parchment-dark: #9a8f7f;
+  --red: #8b3a3a;
+  --red-light: #a84c4c;
+  --gold: #c4a265;
+  --gold-dim: #a08550;
+  --olive: #4a5c3e;
+  --olive-light: #5e7350;
+  --steel: #5a7a9a;
+  --steel-light: #7094b4;
+
+  --font-display: 'Playfair Display', Georgia, serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html, body {
+  height: 100%;
+  overflow: hidden;
+}
+
+@media (max-width: 768px) {
+  html, body {
+    height: auto;
+    overflow: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+  body {
+    padding-bottom: env(safe-area-inset-bottom, 0);
+  }
+}
+
+body {
+  font-family: var(--font-body);
+  background: var(--navy);
+  color: var(--parchment);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+/* ===== HEADER ===== */
+.header {
+  background: linear-gradient(180deg, #0f1620 0%, var(--navy) 100%);
+  border-bottom: 1px solid rgba(196,162,101,0.2);
+  padding: 12px 24px 0;
+  position: relative;
+}
+
+@media (max-width: 768px) {
+  .header {
+    padding: 10px 16px 0;
+    position: sticky;
+    top: 0;
+    z-index: 20;
+  }
+}
+
+.header-top {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 12px;
+}
+
+@media (max-width: 768px) {
+  .header-top {
+    gap: 10px;
+    margin-bottom: 8px;
+  }
+}
+
+.logo-icon {
+  width: 40px;
+  height: 40px;
+  flex-shrink: 0;
+}
+
+@media (max-width: 768px) {
+  .logo-icon {
+    width: 32px;
+    height: 32px;
+  }
+}
+
+.site-title {
+  font-family: var(--font-display);
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--gold);
+  letter-spacing: 0.5px;
+}
+
+@media (max-width: 768px) {
+  .site-title {
+    font-size: 18px;
+  }
+}
+
+.site-subtitle {
+  font-size: 12px;
+  color: var(--parchment-dark);
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+/* Tabs */
+.tabs {
+  display: flex;
+  gap: 0;
+}
+
+@media (max-width: 768px) {
+  .tabs {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+  .tabs::-webkit-scrollbar { display: none; }
+}
+
+.tab {
+  font-family: var(--font-body);
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+  color: var(--parchment-dark);
+  background: none;
+  border: none;
+  padding: 10px 24px;
+  cursor: pointer;
+  border-bottom: 3px solid transparent;
+  transition: all 0.2s ease;
+  position: relative;
+}
+
+@media (max-width: 768px) {
+  .tab {
+    font-size: 13px;
+    padding: 10px 14px;
+    white-space: nowrap;
+    flex-shrink: 0;
+    min-height: 44px;
+  }
+}
+
+.tab:hover {
+  color: var(--parchment);
+}
+
+.tab.active {
+  color: var(--gold);
+  border-bottom-color: var(--gold);
+}
+
+/* ===== MAIN LAYOUT ===== */
+.main {
+  display: grid;
+  grid-template-columns: 300px 1fr 1fr;
+  height: calc(100vh - 118px);
+  overflow: hidden;
+}
+
+@media (max-width: 768px) {
+  .main {
+    display: flex;
+    flex-direction: column;
+    height: auto;
+    overflow: visible;
+    min-height: calc(100vh - 100px);
+  }
+}
+
+/* ===== CONTROLS PANEL ===== */
+.controls {
+  background: var(--navy-mid);
+  border-right: 1px solid rgba(196,162,101,0.15);
+  padding: 20px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+@media (max-width: 768px) {
+  .controls {
+    border-right: none;
+    border-bottom: 1px solid rgba(196,162,101,0.15);
+    padding: 16px;
+    overflow-y: visible;
+    gap: 14px;
+  }
+}
+
+.control-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.control-label {
+  font-family: var(--font-display);
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--gold);
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+}
+
+select, input[type="number"] {
+  font-family: var(--font-body);
+  font-size: 13px;
+  color: var(--parchment);
+  background: var(--navy);
+  border: 1px solid rgba(196,162,101,0.25);
+  border-radius: 4px;
+  padding: 8px 10px;
+  outline: none;
+  transition: border-color 0.2s;
+  width: 100%;
+}
+
+@media (max-width: 768px) {
+  select, input[type="number"] {
+    font-size: 16px;
+    padding: 12px;
+    min-height: 44px;
+    border-radius: 8px;
+  }
+}
+
+select:focus, input[type="number"]:focus {
+  border-color: var(--gold);
+}
+
+select option {
+  background: var(--navy);
+  color: var(--parchment);
+}
+
+/* Distance slider */
+.distance-slider-container {
+  position: relative;
+  padding: 0 0 28px;
+}
+
+.distance-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 6px;
+  background: var(--navy);
+  border-radius: 3px;
+  border: 1px solid rgba(196,162,101,0.25);
+  outline: none;
+  cursor: pointer;
+}
+
+.distance-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: var(--gold);
+  border: 2px solid var(--navy);
+  cursor: pointer;
+  box-shadow: 0 0 6px rgba(196,162,101,0.4);
+}
+
+@media (max-width: 768px) {
+  .distance-slider::-webkit-slider-thumb {
+    width: 28px;
+    height: 28px;
+    border-width: 3px;
+  }
+  .distance-slider {
+    height: 8px;
+  }
+}
+
+.distance-slider::-moz-range-thumb {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: var(--gold);
+  border: 2px solid var(--navy);
+  cursor: pointer;
+}
+
+.distance-ticks {
+  display: flex;
+  justify-content: space-between;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  font-size: 9px;
+  color: var(--parchment-dark);
+  white-space: nowrap;
+}
+
+@media (max-width: 768px) {
+  .distance-ticks {
+    font-size: 10px;
+  }
+  .distance-ticks span {
+    min-width: 0;
+  }
+}
+
+.distance-value-display {
+  text-align: center;
+  font-family: var(--font-body);
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--gold);
+  margin: 4px 0;
+  font-variant-numeric: tabular-nums lining-nums;
+}
+
+/* Checkboxes */
+.checkbox-group {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.checkbox-group input[type="checkbox"] {
+  accent-color: var(--gold);
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  .checkbox-group {
+    min-height: 44px;
+    padding: 4px 0;
+  }
+  .checkbox-group input[type="checkbox"] {
+    width: 20px;
+    height: 20px;
+  }
+  .checkbox-group label {
+    font-size: 14px;
+  }
+}
+
+.checkbox-group label {
+  font-size: 13px;
+  color: var(--parchment);
+  cursor: pointer;
+  user-select: none;
+}
+
+/* Loss input */
+.loss-input {
+  width: 70px !important;
+  text-align: center;
+}
+
+/* Info badges */
+.info-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 11px;
+  padding: 4px 8px;
+  border-radius: 3px;
+  font-weight: 500;
+}
+
+.info-badge.available {
+  background: rgba(74,92,62,0.3);
+  color: var(--olive-light);
+  border: 1px solid rgba(74,92,62,0.4);
+}
+
+.info-badge.unavailable {
+  background: rgba(139,58,58,0.15);
+  color: var(--parchment-dark);
+  border: 1px solid rgba(139,58,58,0.2);
+}
+
+.badges-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.separator {
+  border: none;
+  border-top: 1px solid rgba(196,162,101,0.1);
+  margin: 4px 0;
+}
+
+/* ===== RESULTS PANEL ===== */
+.results {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 30px;
+  text-align: center;
+  background: radial-gradient(ellipse at center, rgba(196,162,101,0.03) 0%, transparent 70%);
+  position: relative;
+  overflow: hidden;
+}
+
+@media (max-width: 768px) {
+  .results {
+    padding: 24px 16px;
+    border-bottom: 1px solid rgba(196,162,101,0.1);
+  }
+}
+
+.result-context {
+  font-size: 12px;
+  color: var(--parchment-dark);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 8px;
+}
+
+.result-value {
+  font-family: var(--font-display);
+  font-size: 72px;
+  font-weight: 800;
+  color: var(--gold);
+  line-height: 1;
+  margin-bottom: 16px;
+  text-shadow: 0 0 40px rgba(196,162,101,0.2);
+  transition: all 0.3s ease;
+  font-variant-numeric: lining-nums;
+}
+
+@media (max-width: 768px) {
+  .result-value {
+    font-size: 56px;
+    margin-bottom: 12px;
+  }
+}
+
+.result-explanation {
+  font-size: 15px;
+  color: var(--parchment);
+  max-width: 380px;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.result-modifier-note {
+  font-size: 12px;
+  color: var(--parchment-dark);
+  font-style: italic;
+  max-width: 380px;
+}
+
+.result-modifier-note .highlight {
+  color: var(--red-light);
+}
+
+.result-details {
+  margin-top: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.result-detail-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-size: 12px;
+}
+
+.result-detail-label {
+  color: var(--parchment-dark);
+}
+
+.result-detail-value {
+  color: var(--parchment);
+  font-weight: 600;
+}
+
+.result-flash {
+  animation: flashResult 0.4s ease;
+}
+
+@keyframes flashResult {
+  0% { transform: scale(1.1); opacity: 0.5; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+/* ===== CANVAS PANEL ===== */
+.canvas-panel {
+  background: var(--navy-light);
+  border-left: 1px solid rgba(196,162,101,0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  position: relative;
+}
+
+@media (max-width: 768px) {
+  .canvas-panel {
+    border-left: none;
+    padding: 12px;
+    min-height: 360px;
+    aspect-ratio: auto;
+  }
+}
+
+#tacticalCanvas {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+/* ===== FOOTER ===== */
+.footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: #0f1620;
+  border-top: 1px solid rgba(196,162,101,0.1);
+  padding: 6px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 11px;
+  color: var(--parchment-dark);
+  z-index: 10;
+}
+
+@media (max-width: 768px) {
+  .footer {
+    position: relative;
+    padding: 10px 16px;
+    flex-direction: column;
+    gap: 4px;
+    text-align: center;
+  }
+}
+
+.footer a {
+  color: var(--parchment-dark);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.footer a:hover {
+  color: var(--gold);
+}
+
+/* Scrollbar */
+.controls::-webkit-scrollbar { width: 6px; }
+.controls::-webkit-scrollbar-track { background: transparent; }
+.controls::-webkit-scrollbar-thumb { background: rgba(196,162,101,0.2); border-radius: 3px; }
+.controls::-webkit-scrollbar-thumb:hover { background: rgba(196,162,101,0.4); }
+
+/* Hidden */
+.hidden { display: none !important; }
+
+/* ===== MOBILE ADDITIONAL ===== */
+@media (max-width: 768px) {
+  .control-label {
+    font-size: 11px;
+  }
+  .distance-value-display {
+    font-size: 22px;
+  }
+  .distance-slider-container {
+    padding: 4px 0 28px;
+  }
+  .result-explanation {
+    font-size: 14px;
+    max-width: 100%;
+  }
+  .result-modifier-note {
+    max-width: 100%;
+    font-size: 12px;
+  }
+  .result-context {
+    font-size: 11px;
+  }
+  .info-badge {
+    font-size: 12px;
+    padding: 6px 10px;
+    min-height: 36px;
+    display: inline-flex;
+    align-items: center;
+  }
+  .badges-row {
+    gap: 8px;
+  }
+  .loss-input {
+    width: 90px !important;
+    font-size: 16px;
+    min-height: 44px;
+  }
+}
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div class="header-top">
+    <svg class="logo-icon" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Les Combatants Logo">
+      <rect x="2" y="2" width="36" height="36" rx="4" stroke="currentColor" stroke-width="1.5" fill="none" style="color: var(--gold)"/>
+      <path d="M10 30 L20 8 L30 30" stroke="var(--gold)" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <line x1="14" y1="22" x2="26" y2="22" stroke="var(--gold)" stroke-width="1.5" stroke-linecap="round"/>
+      <circle cx="20" cy="14" r="2" fill="var(--red)"/>
+      <line x1="8" y1="33" x2="32" y2="33" stroke="var(--gold-dim)" stroke-width="1" stroke-linecap="round"/>
+    </svg>
+    <div>
+      <div class="site-title">Les Combatants</div>
+      <div class="site-subtitle">Таблица стрельбы</div>
+    </div>
+  </div>
+  <div class="tabs">
+    <button class="tab active" data-tab="musket">Ружейный огонь</button>
+    <button class="tab" data-tab="heavy">Тяжёлая артиллерия</button>
+    <button class="tab" data-tab="light">Лёгкая артиллерия</button>
+  </div>
+</div>
+
+<div class="main">
+  <!-- Controls Panel -->
+  <div class="controls" id="controlsPanel">
+    <!-- Dynamically populated -->
+  </div>
+
+  <!-- Results Panel -->
+  <div class="results" id="resultsPanel">
+    <div class="result-context" id="resultContext">Выберите параметры</div>
+    <div class="result-value" id="resultValue">—</div>
+    <div class="result-explanation" id="resultExplanation">Настройте параметры стрельбы в панели слева для расчёта потерь.</div>
+    <div class="result-modifier-note" id="resultModifiers"></div>
+    <div class="result-details" id="resultDetails"></div>
+  </div>
+
+  <!-- Canvas Panel -->
+  <div class="canvas-panel">
+    <canvas id="tacticalCanvas"></canvas>
+  </div>
+</div>
+
+<div class="footer">
+  <span>Les Combatants — Наполеоновский варгейм</span>
+  <a href="https://www.perplexity.ai/computer" target="_blank" rel="noopener noreferrer">Created with Perplexity Computer</a>
+</div>
+
+<script>
+// ============================================================
+// DATA TABLES
+// ============================================================
+
+const MUSKET_VS_INFANTRY = {
+  shooters: ['колонна/каре (1 рота)', 'линия 2х2 (2 роты)', 'линия (4 роты)', 'стрелки (1 рота)'],
+  shooterKeys: ['kolonnaKare', 'liniya2x2', 'liniya', 'strelki'],
+  targets: ['колонна/каре (фронт/фланг)', 'линия/линия 2х2 (фронт)', 'линия/линия 2х2 (фланг)', 'стрелки/артиллерия (фронт)', 'стрелки/артиллерия (фланг)'],
+  targetKeys: ['kolonnaKare', 'liniyaFront', 'liniyaFlank', 'strelkiArtFront', 'strelkiArtFlank'],
+  distances: [150, 100, 50],
+  data: {
+    kolonnaKare: {
+      kolonnaKare:      ['4K','1','2'],
+      liniyaFront:      ['4K','1','2'],
+      liniyaFlank:      ['1','2','2'],
+      strelkiArtFront:  ['2K','4K','1'],
+      strelkiArtFlank:  ['4K','1','1']
+    },
+    liniya2x2: {
+      kolonnaKare:      ['1','2','4'],
+      liniyaFront:      ['1','2','3'],
+      liniyaFlank:      ['2','3','4'],
+      strelkiArtFront:  ['4K','1','2'],
+      strelkiArtFlank:  ['1','2','2']
+    },
+    liniya: {
+      kolonnaKare:      ['2','4','8'],
+      liniyaFront:      ['2','3','6'],
+      liniyaFlank:      ['3','5','8'],
+      strelkiArtFront:  ['1','2','4'],
+      strelkiArtFlank:  ['1','3','4']
+    },
+    strelki: {
+      kolonnaKare:      ['1','2','4'],
+      liniyaFront:      ['1','2','3'],
+      liniyaFlank:      ['1','3','4'],
+      strelkiArtFront:  ['3K','1','2'],
+      strelkiArtFlank:  ['1','2','2']
+    }
+  }
+};
+
+const MUSKET_VS_CAVALRY = {
+  shooters: ['колонна/каре (1 рота)', 'линия 2х2 (2 роты)', 'линия (4 роты)', 'стрелки (1 рота)'],
+  shooterKeys: ['kolonnaKare', 'liniya2x2', 'liniya', 'strelki'],
+  targets: ['линия/линия 2х2 (фронт)', 'линия/линия 2х2 (фланг)', 'колонна/арт.на передках (фронт)', 'колонна/арт.на передках (фланг)'],
+  targetKeys: ['liniyaFront', 'liniyaFlank', 'kolonnaArtFront', 'kolonnaArtFlank'],
+  distances: [150, 100, 50],
+  data: {
+    kolonnaKare: {
+      liniyaFront:      ['2K','4K','1'],
+      liniyaFlank:      ['4K','1','1'],
+      kolonnaArtFront:  ['2K','4K','1'],
+      kolonnaArtFlank:  ['4K','1','1']
+    },
+    liniya2x2: {
+      liniyaFront:      ['3K','1','2'],
+      liniyaFlank:      ['1','2','2'],
+      kolonnaArtFront:  ['3K','1','2'],
+      kolonnaArtFlank:  ['1','2','2']
+    },
+    liniya: {
+      liniyaFront:      ['1','2','4'],
+      liniyaFlank:      ['1','3','5'],
+      kolonnaArtFront:  ['1','2','4'],
+      kolonnaArtFlank:  ['1','3','5']
+    },
+    strelki: {
+      liniyaFront:      ['1','1','2'],
+      liniyaFlank:      ['1','2','3'],
+      kolonnaArtFront:  ['1','1','2'],
+      kolonnaArtFlank:  ['1','2','3']
+    }
+  }
+};
+
+// Artillery data
+// Heavy Artillery distances: 1000, 900, 800, 700, 600, 500, 400, 300, 200, 100
+// Light Artillery distances: 800, 600, 500, 400, 350, 250, 200, 100
+
+const HEAVY_ARTY = {
+  distances: [1000, 900, 800, 700, 600, 500, 400, 300, 200, 100],
+  ricochetDists: [700, 600, 500, 400],
+  canisterDists: [200, 100],
+  howitzerDists: [800, 700, 600, 500],
+  vsInfantry: {
+    targets: ['ФРОНТ линия/линия 2х2', 'ФРОНТ колонна/каре, ФЛАНГ линия', 'СТРЕЛКИ'],
+    targetKeys: ['frontLiniya', 'frontKolonna', 'strelki'],
+    data: {
+      frontLiniya:  ['17%','33%','50%','67%','83%','1+4K','2+4K','3+4K','4+4K','5+4K'],
+      frontKolonna: ['33%','50%','67%','83%','1+5K','2+5K','3+5K','4+5K','5+5K','6+5K'],
+      strelki:      ['0%','17%','33%','50%','67%','83%','1+2K','2+2K','3+2K','4+2K']
+    }
+  },
+  vsCavalry: {
+    targets: ['ФРОНТ линия', 'ФРОНТ колонна, ФЛАНГ линия', 'Рикошет по кавалерии'],
+    targetKeys: ['frontLiniya', 'frontKolonna', 'ricochet'],
+    data: {
+      frontLiniya:  ['0%','0%','17%','33%','50%','67%','83%','1+2K','2+2K','3+2K'],
+      frontKolonna: ['0%','17%','33%','50%','67%','83%','1+3K','2+3K','3+3K','4+3K'],
+      ricochet:     ['0','0','0','0','0\\1','1','1\\2','2','','']
+    }
+  },
+  vsArtillery: {
+    targets: ['На позиции', 'На передках'],
+    targetKeys: ['naPozitsii', 'naPeredkah'],
+    data: {
+      naPozitsii: ['0%','17%','33%','50%','67%','83%','1+2K','2+2K','3+2K','4+2K'],
+      naPeredkah: ['0%','0%','17%','33%','50%','67%','83%','1+1K','2+1K','3+1K']
+    }
+  }
+};
+
+const LIGHT_ARTY = {
+  distances: [800, 600, 500, 400, 350, 250, 200, 100],
+  ricochetDists: [600, 500, 400, 350],
+  canisterDists: [200, 100],
+  howitzerDists: [800, 600, 500, 400],
+  vsInfantry: {
+    targets: ['ФРОНТ линия', 'ФРОНТ колонна/каре, ФЛАНГ линия', 'СТРЕЛКИ'],
+    targetKeys: ['frontLiniya', 'frontKolonna', 'strelki'],
+    data: {
+      frontLiniya:  ['50%','67%','83%','1+4K','2+4K','3+4K','4+4K','5+4K'],
+      frontKolonna: ['67%','83%','1+5K','2+5K','3+5K','4+5K','5+5K','6+5K'],
+      strelki:      ['33%','50%','67%','83%','1+2K','2+2K','3+2K','4+2K']
+    }
+  },
+  vsCavalry: {
+    targets: ['ФРОНТ линия', 'ФРОНТ колонна, ФЛАНГ линия', 'Рикошет по кавалерии'],
+    targetKeys: ['frontLiniya', 'frontKolonna', 'ricochet'],
+    data: {
+      frontLiniya:  ['17%','33%','50%','67%','83%','1+2K','2+2K','3+2K'],
+      frontKolonna: ['33%','50%','67%','83%','1+3K','2+3K','3+3K','4+3K'],
+      ricochet:     ['0','0','0\\1','1','1\\2','2','','']
+    }
+  },
+  vsArtillery: {
+    targets: ['На позиции', 'На передках'],
+    targetKeys: ['naPozitsii', 'naPeredkah'],
+    data: {
+      naPozitsii: ['33%','50%','67%','83%','1+2K','2+2K','3+2K','4+2K'],
+      naPeredkah: ['17%','33%','50%','67%','83%','1+1K','2+1K','3+1K']
+    }
+  }
+};
+
+// ============================================================
+// RESULT SCALE (for step shifting with modifiers/losses)
+// ============================================================
+// The universal scale for artillery is:
+// 0%, 17%, 33%, 50%, 67%, 83%, then 1+NK, 2+NK, 3+NK, ...
+// For musket fire the scale is:
+// 0, ?K values, 1, 2, 3, 4, 5, 6, 7, 8...
+// We handle step shifts on the raw data arrays.
+
+// ============================================================
+// STATE
+// ============================================================
+let currentTab = 'musket';
+let animTimer = null;
+let animPhase = 0;
+
+// ============================================================
+// UI RENDERING
+// ============================================================
+
+function renderControls() {
+  const panel = document.getElementById('controlsPanel');
+
+  if (currentTab === 'musket') {
+    panel.innerHTML = `
+      <div class="control-group">
+        <span class="control-label">Тип огня</span>
+        <select id="fireType">
+          <option value="infantry">По пехоте</option>
+          <option value="cavalry">По кавалерии</option>
+        </select>
+      </div>
+      <div class="control-group">
+        <span class="control-label">Формация стреляющего</span>
+        <select id="shooterFormation"></select>
+      </div>
+      <div class="control-group">
+        <span class="control-label">Цель</span>
+        <select id="targetFormation"></select>
+      </div>
+      <div class="control-group">
+        <span class="control-label">Дистанция (см)</span>
+        <div class="distance-value-display" id="distanceDisplay">100</div>
+        <div class="distance-slider-container">
+          <input type="range" class="distance-slider" id="distanceSlider" min="0" max="2" step="1" value="1">
+          <div class="distance-ticks" id="distanceTicks"></div>
+        </div>
+      </div>
+      <hr class="separator">
+      <div class="control-group">
+        <span class="control-label">Потери стреляющего</span>
+        <input type="number" class="loss-input" id="shooterLosses" min="0" max="36" value="0">
+        <span style="font-size:11px;color:var(--parchment-dark)" id="lossNote">Каждые 12 потерь = −1 шаг</span>
+      </div>
+    `;
+    populateMusketDropdowns();
+    attachMusketListeners();
+  } else {
+    const artyData = currentTab === 'heavy' ? HEAVY_ARTY : LIGHT_ARTY;
+    const artyName = currentTab === 'heavy' ? 'Тяжёлая' : 'Лёгкая';
+    panel.innerHTML = `
+      <div class="control-group">
+        <span class="control-label">Тип цели</span>
+        <select id="artyTargetType">
+          <option value="infantry">По пехоте</option>
+          <option value="cavalry">По кавалерии</option>
+          <option value="artillery">По артиллерии</option>
+        </select>
+      </div>
+      <div class="control-group">
+        <span class="control-label">Цель</span>
+        <select id="artyTarget"></select>
+      </div>
+      <div class="control-group">
+        <span class="control-label">Дистанция (см)</span>
+        <div class="distance-value-display" id="distanceDisplay">—</div>
+        <div class="distance-slider-container">
+          <input type="range" class="distance-slider" id="distanceSlider" min="0" max="${artyData.distances.length - 1}" step="1" value="0">
+          <div class="distance-ticks" id="distanceTicks"></div>
+        </div>
+      </div>
+      <hr class="separator">
+      <div class="control-group">
+        <div class="checkbox-group">
+          <input type="checkbox" id="howitzerCheck">
+          <label for="howitzerCheck">Навесной огонь (−1 шаг)</label>
+        </div>
+      </div>
+      <div class="control-group">
+        <div class="checkbox-group">
+          <input type="checkbox" id="trophyCheck">
+          <label for="trophyCheck">Трофейные пушки (−1 шаг)</label>
+        </div>
+      </div>
+      <hr class="separator">
+      <div class="badges-row" id="badgesRow"></div>
+    `;
+    populateArtyDropdowns();
+    attachArtyListeners();
+  }
+
+  updateResult();
+}
+
+function populateMusketDropdowns() {
+  const fireType = document.getElementById('fireType').value;
+  const table = fireType === 'infantry' ? MUSKET_VS_INFANTRY : MUSKET_VS_CAVALRY;
+  const shooterSelect = document.getElementById('shooterFormation');
+  const targetSelect = document.getElementById('targetFormation');
+
+  shooterSelect.innerHTML = table.shooters.map((s, i) =>
+    `<option value="${table.shooterKeys[i]}">${s}</option>`
+  ).join('');
+
+  targetSelect.innerHTML = table.targets.map((t, i) =>
+    `<option value="${table.targetKeys[i]}">${t}</option>`
+  ).join('');
+
+  // Distance ticks
+  const ticks = document.getElementById('distanceTicks');
+  ticks.innerHTML = table.distances.map(d => `<span>${d}</span>`).join('');
+  document.getElementById('distanceSlider').max = table.distances.length - 1;
+  document.getElementById('distanceSlider').value = 1;
+  document.getElementById('distanceDisplay').textContent = table.distances[1];
+
+  // Update loss note for strelki
+  updateLossNote();
+}
+
+function populateArtyDropdowns() {
+  const artyData = currentTab === 'heavy' ? HEAVY_ARTY : LIGHT_ARTY;
+  const targetType = document.getElementById('artyTargetType').value;
+  const targetSelect = document.getElementById('artyTarget');
+  let section;
+
+  if (targetType === 'infantry') section = artyData.vsInfantry;
+  else if (targetType === 'cavalry') section = artyData.vsCavalry;
+  else section = artyData.vsArtillery;
+
+  targetSelect.innerHTML = section.targets.map((t, i) =>
+    `<option value="${section.targetKeys[i]}">${t}</option>`
+  ).join('');
+
+  // Distance ticks
+  const ticks = document.getElementById('distanceTicks');
+  const dists = artyData.distances;
+  ticks.innerHTML = dists.map(d => `<span>${d}</span>`).join('');
+
+  document.getElementById('distanceSlider').max = dists.length - 1;
+  document.getElementById('distanceSlider').value = 0;
+  document.getElementById('distanceDisplay').textContent = dists[0];
+
+  updateBadges();
+}
+
+function updateLossNote() {
+  const note = document.getElementById('lossNote');
+  if (!note) return;
+  const shooterKey = document.getElementById('shooterFormation')?.value;
+  if (shooterKey === 'strelki') {
+    note.textContent = 'Каждые 3 потери = −1 шаг (стрелки)';
+  } else {
+    note.textContent = 'Каждые 12 потерь = −1 шаг';
+  }
+}
+
+function updateBadges() {
+  const badgesRow = document.getElementById('badgesRow');
+  if (!badgesRow) return;
+  const artyData = currentTab === 'heavy' ? HEAVY_ARTY : LIGHT_ARTY;
+  const distIdx = parseInt(document.getElementById('distanceSlider').value);
+  const dist = artyData.distances[distIdx];
+
+  const ricochetAvail = artyData.ricochetDists.includes(dist);
+  const canisterAvail = artyData.canisterDists.includes(dist);
+  const howitzerAvail = artyData.howitzerDists.includes(dist);
+
+  badgesRow.innerHTML = `
+    <span class="info-badge ${howitzerAvail ? 'available' : 'unavailable'}">
+      ${howitzerAvail ? '✓' : '✗'} Навесной
+    </span>
+    <span class="info-badge ${ricochetAvail ? 'available' : 'unavailable'}">
+      ${ricochetAvail ? '✓' : '✗'} Рикошет
+    </span>
+    <span class="info-badge ${canisterAvail ? 'available' : 'unavailable'}">
+      ${canisterAvail ? '✓' : '✗'} Картечь
+    </span>
+  `;
+}
+
+// ============================================================
+// LISTENERS
+// ============================================================
+
+function attachMusketListeners() {
+  document.getElementById('fireType').addEventListener('change', () => {
+    populateMusketDropdowns();
+    updateResult();
+  });
+  document.getElementById('shooterFormation').addEventListener('change', () => {
+    updateLossNote();
+    updateResult();
+  });
+  document.getElementById('targetFormation').addEventListener('change', updateResult);
+  document.getElementById('distanceSlider').addEventListener('input', () => {
+    const table = document.getElementById('fireType').value === 'infantry' ? MUSKET_VS_INFANTRY : MUSKET_VS_CAVALRY;
+    const idx = parseInt(document.getElementById('distanceSlider').value);
+    document.getElementById('distanceDisplay').textContent = table.distances[idx];
+    updateResult();
+  });
+  document.getElementById('shooterLosses').addEventListener('input', updateResult);
+}
+
+function attachArtyListeners() {
+  document.getElementById('artyTargetType').addEventListener('change', () => {
+    populateArtyDropdowns();
+    updateResult();
+  });
+  document.getElementById('artyTarget').addEventListener('change', updateResult);
+  document.getElementById('distanceSlider').addEventListener('input', () => {
+    const artyData = currentTab === 'heavy' ? HEAVY_ARTY : LIGHT_ARTY;
+    const idx = parseInt(document.getElementById('distanceSlider').value);
+    document.getElementById('distanceDisplay').textContent = artyData.distances[idx];
+    updateBadges();
+    updateResult();
+  });
+  document.getElementById('howitzerCheck').addEventListener('change', updateResult);
+  document.getElementById('trophyCheck').addEventListener('change', updateResult);
+}
+
+// ============================================================
+// RESULT CALCULATION
+// ============================================================
+
+function parseValue(raw) {
+  if (raw === undefined || raw === null || raw === '') return { type: 'none', display: '—' };
+
+  const s = String(raw).trim();
+
+  // Percentage
+  if (s.endsWith('%')) {
+    const pct = parseInt(s);
+    return { type: 'percent', percent: pct, display: s };
+  }
+
+  // X+YK pattern
+  const plusK = s.match(/^(\d+)\+(\d+)K$/);
+  if (plusK) {
+    return { type: 'plusK', guaranteed: parseInt(plusK[1]), bonus: parseInt(plusK[2]), display: s };
+  }
+
+  // NK pattern (no plus)
+  const nk = s.match(/^(\d+)K$/);
+  if (nk) {
+    return { type: 'dieK', amount: parseInt(nk[1]), display: s };
+  }
+
+  // Ricochet pattern like "0\1" or "1\2"
+  if (s.includes('\\')) {
+    return { type: 'ricochet', display: s.replace(/\\/g, '/') };
+  }
+
+  // Plain number
+  const num = parseInt(s);
+  if (!isNaN(num)) {
+    return { type: 'plain', value: num, display: s };
+  }
+
+  return { type: 'raw', display: s };
+}
+
+// Build the ordered scale for step-shifting.
+// For musket, scale is: ... 2K, 3K, 4K, 1, 2, 3, 4, 5, 6, 7, 8 ...
+// Actually each row has its own progression. For step shifting, we shift index in the distance array.
+
+function getMusketResult() {
+  const fireType = document.getElementById('fireType').value;
+  const table = fireType === 'infantry' ? MUSKET_VS_INFANTRY : MUSKET_VS_CAVALRY;
+  const shooterKey = document.getElementById('shooterFormation').value;
+  const targetKey = document.getElementById('targetFormation').value;
+  const distIdx = parseInt(document.getElementById('distanceSlider').value);
+  const losses = parseInt(document.getElementById('shooterLosses').value) || 0;
+
+  const row = table.data[shooterKey]?.[targetKey];
+  if (!row) return null;
+
+  // Calculate loss degradation
+  const isStrelki = shooterKey === 'strelki';
+  const stepsLost = isStrelki ? Math.floor(losses / 3) : Math.floor(losses / 12);
+
+  // The step shifting: moving left in the array means worse result (farther distance equivalent)
+  // distIdx 0 = farthest, last = closest. Shifting left means increasing distIdx negatively.
+  // Actually "−1 step left" means we look at a result one column to the left (farther away).
+  let effectiveIdx = distIdx - stepsLost;
+  if (effectiveIdx < 0) effectiveIdx = -1; // off the table = 0
+
+  let rawValue, baseValue;
+  if (effectiveIdx < 0) {
+    rawValue = '0';
+    baseValue = '0';
+  } else {
+    rawValue = row[effectiveIdx];
+    baseValue = row[distIdx];
+  }
+
+  return {
+    raw: rawValue,
+    base: baseValue,
+    stepsLost,
+    distance: table.distances[distIdx],
+    shooterKey,
+    targetKey,
+    fireType
+  };
+}
+
+function getArtyResult() {
+  const artyData = currentTab === 'heavy' ? HEAVY_ARTY : LIGHT_ARTY;
+  const targetType = document.getElementById('artyTargetType').value;
+  const targetKey = document.getElementById('artyTarget').value;
+  const distIdx = parseInt(document.getElementById('distanceSlider').value);
+  const howitzer = document.getElementById('howitzerCheck').checked;
+  const trophy = document.getElementById('trophyCheck').checked;
+
+  let section;
+  if (targetType === 'infantry') section = artyData.vsInfantry;
+  else if (targetType === 'cavalry') section = artyData.vsCavalry;
+  else section = artyData.vsArtillery;
+
+  const row = section.data[targetKey];
+  if (!row) return null;
+
+  let stepsLost = 0;
+  if (howitzer) stepsLost += 1;
+  if (trophy) stepsLost += 1;
+
+  // For ricochet, no step shifting
+  const isRicochet = targetKey === 'ricochet';
+
+  let effectiveIdx = isRicochet ? distIdx : distIdx - stepsLost;
+  if (effectiveIdx < 0) effectiveIdx = -1;
+
+  let rawValue, baseValue;
+  if (effectiveIdx < 0) {
+    rawValue = '0%';
+    baseValue = row[distIdx];
+  } else if (effectiveIdx >= row.length) {
+    rawValue = row[row.length - 1];
+    baseValue = row[distIdx];
+  } else {
+    rawValue = row[effectiveIdx];
+    baseValue = row[distIdx];
+  }
+
+  // Canister bonus
+  const dist = artyData.distances[distIdx];
+  const canisterAvail = artyData.canisterDists.includes(dist);
+  let canisterBonus = 0;
+  if (canisterAvail && !isRicochet) {
+    canisterBonus = 2; // At canister range (200 and 100), always +2
+  }
+
+  return {
+    raw: rawValue,
+    base: baseValue,
+    stepsLost: isRicochet ? 0 : stepsLost,
+    distance: dist,
+    targetType,
+    targetKey,
+    canisterBonus,
+    isRicochet,
+    howitzer,
+    trophy
+  };
+}
+
+function explainValue(parsed, canisterBonus) {
+  canisterBonus = canisterBonus || 0;
+  let text = '';
+  let bonusText = '';
+
+  if (canisterBonus > 0) {
+    bonusText = ` + ${canisterBonus} (картечь)`;
+  }
+
+  switch (parsed.type) {
+    case 'percent':
+      if (parsed.percent === 0) {
+        text = 'Попадание невозможно на этой дистанции.';
+        if (canisterBonus > 0) text += ` Но картечь даёт +${canisterBonus} потерь.`;
+      } else {
+        const threshold = Math.ceil((100 - parsed.percent) / (100/6)) + 1;
+        text = `Вероятность попадания: ${parsed.percent}%. Бросьте d6 — при выпадении ${threshold}+ попадание (1 потеря).`;
+        if (canisterBonus > 0) text += ` Картечь: +${canisterBonus} потерь.`;
+      }
+      break;
+    case 'plusK':
+      if (canisterBonus > 0) {
+        text = `Гарантировано ${parsed.guaranteed} + ${canisterBonus} (картечь) = ${parsed.guaranteed + canisterBonus} потерь. Бросок d6: при 4+ ещё ${parsed.bonus} потерь.`;
+      } else {
+        text = `Гарантировано ${parsed.guaranteed} потерь. Бросок d6: при 4+ ещё ${parsed.bonus} потерь.`;
+      }
+      break;
+    case 'dieK':
+      text = `Бросок d6: при 4+ — ${parsed.amount} потерь.`;
+      if (canisterBonus > 0) text += ` Картечь: +${canisterBonus} потерь.`;
+      break;
+    case 'plain':
+      if (parsed.value === 0 && canisterBonus === 0) {
+        text = 'Попадание невозможно (результат снижен из-за потерь).';
+      } else {
+        const total = parsed.value + canisterBonus;
+        text = `Потери: ${total} фигурок (гарантировано).`;
+      }
+      break;
+    case 'ricochet':
+      text = `Рикошет: ${parsed.display} потерь.`;
+      break;
+    case 'none':
+      text = 'Нет данных для этой комбинации.';
+      break;
+    case 'raw':
+      text = `Результат: ${parsed.display}`;
+      break;
+    default:
+      text = '';
+  }
+  return text;
+}
+
+function updateResult() {
+  let result;
+  if (currentTab === 'musket') {
+    result = getMusketResult();
+  } else {
+    result = getArtyResult();
+  }
+
+  const valueEl = document.getElementById('resultValue');
+  const explEl = document.getElementById('resultExplanation');
+  const modEl = document.getElementById('resultModifiers');
+  const ctxEl = document.getElementById('resultContext');
+  const detailsEl = document.getElementById('resultDetails');
+
+  if (!result) {
+    valueEl.textContent = '—';
+    explEl.textContent = 'Нет данных.';
+    modEl.textContent = '';
+    ctxEl.textContent = '';
+    detailsEl.innerHTML = '';
+    drawCanvas();
+    return;
+  }
+
+  const parsed = parseValue(result.raw);
+
+  // Display with canister bonus incorporated into display
+  let displayValue = parsed.display;
+  const canisterBonus = result.canisterBonus || 0;
+
+  if (canisterBonus > 0 && parsed.type === 'plusK') {
+    displayValue = `${parsed.guaranteed + canisterBonus}+${parsed.bonus}K`;
+  } else if (canisterBonus > 0 && parsed.type === 'plain') {
+    displayValue = String(parsed.value + canisterBonus);
+  } else if (canisterBonus > 0 && parsed.type === 'percent' && parsed.percent === 0) {
+    displayValue = String(canisterBonus);
+  }
+
+  valueEl.textContent = displayValue;
+  valueEl.classList.remove('result-flash');
+  void valueEl.offsetWidth;
+  valueEl.classList.add('result-flash');
+
+  ctxEl.textContent = `Дистанция: ${result.distance} см`;
+
+  explEl.textContent = explainValue(parsed, canisterBonus);
+
+  // Modifiers note
+  let mods = [];
+  if (result.stepsLost > 0) {
+    if (currentTab === 'musket') {
+      mods.push(`<span class="highlight">Деградация от потерь: −${result.stepsLost} шаг(а)</span>`);
+    } else {
+      if (result.howitzer) mods.push('Навесной огонь: −1 шаг');
+      if (result.trophy) mods.push('Трофейные пушки: −1 шаг');
+    }
+    const baseParsed = parseValue(result.base);
+    if (result.base !== result.raw) {
+      mods.push(`Базовый результат: ${baseParsed.display}`);
+    }
+  }
+  if (canisterBonus > 0) {
+    mods.push(`Картечь: +${canisterBonus} к потерям`);
+  }
+  modEl.innerHTML = mods.join('<br>');
+
+  detailsEl.innerHTML = '';
+
+  drawCanvas(result);
+}
+
+// ============================================================
+// CANVAS TACTICAL VIEW
+// ============================================================
+
+function drawCompass(ctx, x, y) {
+  const size = 15;
+  ctx.save();
+  ctx.strokeStyle = 'rgba(196,162,101,0.2)';
+  ctx.fillStyle = 'rgba(196,162,101,0.2)';
+  ctx.lineWidth = 1;
+  // Circle
+  ctx.beginPath();
+  ctx.arc(x, y, size, 0, Math.PI * 2);
+  ctx.stroke();
+  // N arrow
+  ctx.beginPath();
+  ctx.moveTo(x, y - size + 2);
+  ctx.lineTo(x - 4, y - 4);
+  ctx.lineTo(x + 4, y - 4);
+  ctx.closePath();
+  ctx.fill();
+  // N label
+  ctx.font = '600 9px "Inter", sans-serif';
+  ctx.textAlign = 'center';
+  ctx.fillText('N', x, y - size - 4);
+  // Cross
+  ctx.beginPath();
+  ctx.moveTo(x, y - size + 4); ctx.lineTo(x, y + size - 4);
+  ctx.moveTo(x - size + 4, y); ctx.lineTo(x + size - 4, y);
+  ctx.stroke();
+  ctx.restore();
+}
+
+function drawCanvas(result) {
+  const canvas = document.getElementById('tacticalCanvas');
+  const rect = canvas.parentElement.getBoundingClientRect();
+  const dpr = window.devicePixelRatio || 1;
+  canvas.width = (rect.width - 40) * dpr;
+  canvas.height = (rect.height - 40) * dpr;
+  canvas.style.width = (rect.width - 40) + 'px';
+  canvas.style.height = (rect.height - 40) + 'px';
+  const ctx = canvas.getContext('2d');
+  ctx.scale(dpr, dpr);
+  const W = rect.width - 40;
+  const H = rect.height - 40;
+
+  ctx.clearRect(0, 0, W, H);
+
+  // Background - subtle parchment texture effect
+  ctx.fillStyle = 'rgba(232,220,200,0.02)';
+  ctx.fillRect(0, 0, W, H);
+
+  // Grid
+  ctx.strokeStyle = 'rgba(196,162,101,0.04)';
+  ctx.lineWidth = 1;
+  for (let x = 0; x < W; x += 40) {
+    ctx.beginPath(); ctx.moveTo(x, 0); ctx.lineTo(x, H); ctx.stroke();
+  }
+  for (let y = 0; y < H; y += 40) {
+    ctx.beginPath(); ctx.moveTo(0, y); ctx.lineTo(W, y); ctx.stroke();
+  }
+
+  // Compass rose (top-right)
+  drawCompass(ctx, W - 35, 35);
+
+  if (!result) {
+    ctx.fillStyle = 'rgba(196,162,101,0.25)';
+    ctx.font = '16px "Playfair Display", serif';
+    ctx.textAlign = 'center';
+    ctx.fillText('Тактическая схема', W/2, H/2);
+    return;
+  }
+
+  const centerX = W / 2;
+  const isMobile = W < 500;
+  const margin = isMobile ? 60 : 90;
+  const shooterY = H - margin;
+  const targetY = margin;
+
+  // Draw shooter
+  const shooterForm = (currentTab !== 'musket') ? 'battery' : getShooterFormation(result);
+  drawUnit(ctx, centerX, shooterY, shooterForm, '#4a5c3e', '#5e7350', 'Стреляющий');
+
+  // Draw target
+  const targetColor = getTargetColor(result);
+  drawUnit(ctx, centerX, targetY, getTargetFormation(result), targetColor[0], targetColor[1], 'Цель');
+
+  // Distance bracket
+  const bracketX = centerX + 50;
+  ctx.strokeStyle = 'rgba(196,162,101,0.3)';
+  ctx.lineWidth = 1;
+  // Left bracket line
+  ctx.beginPath();
+  ctx.moveTo(bracketX, shooterY - 35);
+  ctx.lineTo(bracketX + 10, shooterY - 35);
+  ctx.lineTo(bracketX + 10, targetY + 35);
+  ctx.lineTo(bracketX, targetY + 35);
+  ctx.stroke();
+
+  // Distance label
+  const distFontSize = isMobile ? 11 : 12;
+  ctx.fillStyle = 'rgba(196,162,101,0.6)';
+  ctx.font = `600 ${distFontSize}px "Inter", sans-serif`;
+  ctx.textAlign = 'left';
+  ctx.fillText(`${result.distance} см`, bracketX + 16, (shooterY + targetY) / 2 + 4);
+
+  // Fire arrow
+  drawFireArrow(ctx, centerX, shooterY - 35, targetY + 35);
+
+  // Casualties
+  drawCasualties(ctx, centerX, targetY, result);
+}
+
+function getShooterFormation(result) {
+  const key = result.shooterKey || '';
+  if (key === 'strelki') return 'skirmish';
+  if (key === 'liniya2x2') return 'line2x2';
+  if (key === 'liniya') return 'line';
+  if (key === 'kolonnaKare') return 'column';
+  return 'column';
+}
+
+function getTargetFormation(result) {
+  const key = result.targetKey || '';
+  // Artillery targets
+  if (key === 'naPozitsii') return 'battery';
+  if (key === 'naPeredkah') return 'limber';
+  if (key === 'ricochet') return 'line';
+  // Musket / general targets
+  if (key === 'strelkiArtFront' || key === 'strelkiArtFlank') return 'skirmish';
+  if (key.includes('strelki') || key.includes('Strelki') || key === 'strelki') return 'skirmish';
+  if (key === 'kolonnaKare') return 'column';
+  if (key === 'kolonnaArtFront' || key === 'kolonnaArtFlank') return 'column';
+  if (key.includes('Flank') || key.includes('flank')) return 'line';
+  if (key.includes('Front') || key.includes('front')) return 'line';
+  if (key.includes('liniya') || key.includes('Liniya')) return 'line';
+  if (key.includes('kolonna') || key.includes('Kolonna')) return 'column';
+  // Artillery vs infantry/cavalry defaults
+  if (key === 'frontLiniya') return 'line';
+  if (key === 'frontKolonna') return 'column';
+  return 'column';
+}
+
+function getTargetColor(result) {
+  if (result.fireType === 'cavalry' || result.targetType === 'cavalry') {
+    return ['#5a7a9a', '#7094b4']; // steel blue for cavalry
+  }
+  if (result.targetType === 'artillery') {
+    return ['#8b6d3a', '#a68544'];
+  }
+  return ['#6b3030', '#8b4444']; // muted red for infantry targets
+}
+
+function drawUnit(ctx, cx, cy, formation, colorDark, colorLight, label) {
+  ctx.save();
+
+  switch (formation) {
+    case 'line':
+      drawRect(ctx, cx - 70, cy - 12, 140, 24, colorDark, colorLight);
+      break;
+    case 'line2x2':
+      drawRect(ctx, cx - 50, cy - 16, 100, 32, colorDark, colorLight);
+      break;
+    case 'column':
+      drawRect(ctx, cx - 20, cy - 30, 40, 60, colorDark, colorLight);
+      break;
+    case 'skirmish':
+      drawSkirmishers(ctx, cx, cy, colorDark, colorLight);
+      break;
+    case 'battery':
+      drawBattery(ctx, cx, cy, colorDark, colorLight);
+      break;
+    case 'limber':
+      drawRect(ctx, cx - 15, cy - 35, 30, 70, colorDark, colorLight);
+      break;
+    default:
+      drawRect(ctx, cx - 20, cy - 20, 40, 40, colorDark, colorLight);
+  }
+
+  // Label
+  const isMobileCanvas = cx * 2 < 500;
+  const labelSize = isMobileCanvas ? 10 : 11;
+  ctx.fillStyle = 'rgba(232,220,200,0.5)';
+  ctx.font = `500 ${labelSize}px "Inter", sans-serif`;
+  ctx.textAlign = 'center';
+  ctx.fillText(label, cx, cy + (formation === 'column' ? 44 : 28));
+
+  ctx.restore();
+}
+
+function drawRect(ctx, x, y, w, h, colorDark, colorLight) {
+  ctx.fillStyle = colorDark;
+  ctx.fillRect(x, y, w, h);
+  ctx.strokeStyle = colorLight;
+  ctx.lineWidth = 2;
+  ctx.strokeRect(x, y, w, h);
+
+  // Inner detail lines
+  ctx.strokeStyle = 'rgba(255,255,255,0.1)';
+  ctx.lineWidth = 1;
+  const rows = Math.max(1, Math.floor(h / 12));
+  for (let i = 1; i < rows; i++) {
+    const ly = y + (h / rows) * i;
+    ctx.beginPath(); ctx.moveTo(x + 3, ly); ctx.lineTo(x + w - 3, ly); ctx.stroke();
+  }
+}
+
+function drawSkirmishers(ctx, cx, cy, colorDark, colorLight) {
+  const positions = [
+    [-25, -10], [0, -18], [25, -8],
+    [-15, 8], [15, 12], [-30, 5], [30, 0]
+  ];
+  positions.forEach(([dx, dy]) => {
+    ctx.beginPath();
+    ctx.arc(cx + dx, cy + dy, 5, 0, Math.PI * 2);
+    ctx.fillStyle = colorDark;
+    ctx.fill();
+    ctx.strokeStyle = colorLight;
+    ctx.lineWidth = 1.5;
+    ctx.stroke();
+  });
+}
+
+function drawBattery(ctx, cx, cy, colorDark, colorLight) {
+  // Draw 4 gun positions
+  for (let i = 0; i < 4; i++) {
+    const x = cx - 36 + i * 24;
+    ctx.fillStyle = colorDark;
+    ctx.fillRect(x - 6, cy - 6, 12, 12);
+    ctx.strokeStyle = colorLight;
+    ctx.lineWidth = 1.5;
+    ctx.strokeRect(x - 6, cy - 6, 12, 12);
+    // Gun barrel
+    ctx.strokeStyle = colorLight;
+    ctx.lineWidth = 2;
+    ctx.beginPath();
+    ctx.moveTo(x, cy - 6);
+    ctx.lineTo(x, cy - 16);
+    ctx.stroke();
+  }
+}
+
+function drawFireArrow(ctx, cx, fromY, toY) {
+  const midY = (fromY + toY) / 2;
+
+  // Arrow line
+  ctx.strokeStyle = 'rgba(196,162,101,0.6)';
+  ctx.lineWidth = 2;
+  ctx.beginPath();
+  ctx.moveTo(cx - 20, fromY);
+  ctx.lineTo(cx - 20, toY + 10);
+  ctx.stroke();
+
+  // Arrowhead
+  ctx.fillStyle = 'rgba(196,162,101,0.6)';
+  ctx.beginPath();
+  ctx.moveTo(cx - 20, toY);
+  ctx.lineTo(cx - 26, toY + 12);
+  ctx.lineTo(cx - 14, toY + 12);
+  ctx.closePath();
+  ctx.fill();
+
+  // Fire flash lines
+  ctx.strokeStyle = 'rgba(255,200,80,0.3)';
+  ctx.lineWidth = 1;
+  for (let i = 0; i < 5; i++) {
+    const y = fromY - 5 + Math.random() * 10 - 5;
+    const x = cx - 20 + (Math.random() - 0.5) * 30;
+    const len = 8 + Math.random() * 12;
+    ctx.beginPath();
+    ctx.moveTo(x, y);
+    ctx.lineTo(x + (Math.random() - 0.5) * len, y - len);
+    ctx.stroke();
+  }
+}
+
+function drawCasualties(ctx, cx, targetY, result) {
+  const parsed = parseValue(result.raw);
+  let casualties = 0;
+
+  switch (parsed.type) {
+    case 'plain': casualties = parsed.value; break;
+    case 'plusK': casualties = parsed.guaranteed; break;
+    case 'dieK': casualties = Math.ceil(parsed.amount / 2); break;
+    case 'percent': casualties = parsed.percent > 0 ? 1 : 0; break;
+    default: casualties = 0;
+  }
+
+  const canisterBonus = result.canisterBonus || 0;
+  casualties += canisterBonus;
+
+  if (casualties <= 0) return;
+
+  // Draw X marks for casualties
+  const maxShow = Math.min(casualties, 12);
+  ctx.strokeStyle = '#8b3a3a';
+  ctx.lineWidth = 2;
+
+  for (let i = 0; i < maxShow; i++) {
+    const col = i % 4;
+    const row = Math.floor(i / 4);
+    const x = cx + 30 + col * 16;
+    const y = targetY - 20 + row * 16;
+
+    ctx.beginPath();
+    ctx.moveTo(x - 4, y - 4);
+    ctx.lineTo(x + 4, y + 4);
+    ctx.stroke();
+
+    ctx.beginPath();
+    ctx.moveTo(x + 4, y - 4);
+    ctx.lineTo(x - 4, y + 4);
+    ctx.stroke();
+  }
+
+  // Casualties count label
+  if (casualties > 0) {
+    ctx.fillStyle = '#8b3a3a';
+    ctx.font = '700 13px "Inter", sans-serif';
+    ctx.textAlign = 'left';
+    ctx.fillText(`−${casualties}`, cx + 30, targetY + 28);
+  }
+}
+
+// ============================================================
+// TAB SWITCHING
+// ============================================================
+
+document.querySelectorAll('.tab').forEach(tab => {
+  tab.addEventListener('click', () => {
+    document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+    tab.classList.add('active');
+    currentTab = tab.dataset.tab;
+    renderControls();
+  });
+});
+
+// ============================================================
+// RESIZE HANDLER
+// ============================================================
+
+let resizeTimer;
+window.addEventListener('resize', () => {
+  clearTimeout(resizeTimer);
+  resizeTimer = setTimeout(() => {
+    drawCanvas(currentTab === 'musket' ? getMusketResult() : getArtyResult());
+  }, 100);
+});
+
+// ============================================================
+// INIT
+// ============================================================
+renderControls();
+</script>
+</body>
+</html>
